@@ -1,0 +1,15 @@
+{
+  "name": "deluxe-mousse-admin",
+  "version": "1.0.0",
+  "description": "Website dengan panel admin untuk Netlify",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Build completed'",
+    "dev": "npx serve .",
+    "deploy": "netlify deploy --prod"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "netlify-cli": "^12.0.0"
+  }
+}
